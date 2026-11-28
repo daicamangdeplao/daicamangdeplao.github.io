@@ -1,0 +1,2 @@
+* Wir implementieren Unit Tests normalerweise für public Methoden. Bei der Implementierung betrachten wir die Abhängigkeiten der Methoden (Dependency) und mocken diese.
+* Interessant ist auch, mocken wir nicht alle Abhängigkeiten. Einige davon verwenden um zu verifizieren. Daher können wir diese Abhängigkeiten unter zwei Kategorien gruppieren: Mocked Dependencies (Consumer) und Verified Dependencies (Producer).
