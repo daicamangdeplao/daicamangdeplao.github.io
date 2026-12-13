@@ -58,7 +58,7 @@ unabhängig von Framework, Sprache und Infrastruktur.
 1. Welches Problem löst das Feature, und für wen?
 2. Auf welchem Mechanismus beruht die Lösung? Zum Beispiel Caching,
    Events, Idempotenz oder Optimistic Locking.
-3. Welche Invarianten müssen immer gelten?
+3. Welche Invarianten (điều kiện bất biến) müssen immer gelten?
 4. Welche Annahmen gelten für Umgebung, Last und Nutzerverhalten?
 5. Wo liegen die Grenzen des Ansatzes? Man kann auch fragen:  **Unter welchen Bedingungen löst die gewählte Idee das Problem nicht mehr zuverlässig oder nicht gut genug?**
 
