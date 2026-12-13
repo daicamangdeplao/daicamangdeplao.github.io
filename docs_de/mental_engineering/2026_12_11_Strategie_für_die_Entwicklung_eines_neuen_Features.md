@@ -6,7 +6,7 @@
 > nachvollziehen.
 
 Der Proof ist der Nachweis, dass ein Feature richtig funktioniert. Er
-erklärt, warum das Feature funktioniert und wie es in das bestehende
+erklärt, **warum** das Feature funktioniert und **wie** es in das bestehende
 System passt.
 
 **Die Strategie lautet:** Zuerst den Proof erarbeiten und verstehen,
@@ -48,9 +48,9 @@ Proof
 Die Reihenfolge ist bewusst gewählt. Ohne Prinzipien kein sinnvolles
 Data-Design. Ohne Data-Design kein sauberer Flow.
 
-## 4. Prinzipien
+## 4. Prinzipien (Nguyên lý hoạt động)
 
-Die Prinzipien beschreiben, warum das Feature funktioniert. Sie sind
+Die Prinzipien beschreiben, **warum** das Feature funktioniert. Sie sind
 unabhängig von Framework, Sprache und Infrastruktur.
 
 **Zu klären ist:**
@@ -66,9 +66,9 @@ unabhängig von Framework, Sprache und Infrastruktur.
 > erklären kann, hat es noch nicht verstanden. Dann ist es zu früh für
 > den KI-Agenten.
 
-## 5. Technische Implementierung
+## 5. Technische Implementierung (Kỹ thuật cấu hình)
 
-Die technische Implementierung beschreibt, wie das Prinzip im konkreten
+Die technische Implementierung beschreibt, **wie** das Prinzip im konkreten
 System umgesetzt wird. Sie besteht aus Data-Design und Flow-Design.
 
 ### 5.1 Data-Design
@@ -111,7 +111,7 @@ angelegt --> aktiv --> archiviert --> gelöscht
 
 ### 5.2 Flow-Design (Logik-Design)
 
-Das Flow-Design beschreibt, wie die Logik abläuft. Es hängt direkt von
+Das Flow-Design beschreibt, **wie** die Logik abläuft. Es hängt direkt von
 den Functional Requirements ab.
 
 **Vorgehen:**
