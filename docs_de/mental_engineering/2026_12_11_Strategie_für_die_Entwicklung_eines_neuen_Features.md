@@ -60,7 +60,7 @@ unabhängig von Framework, Sprache und Infrastruktur.
     Events, Idempotenz oder Optimistic Locking.
 -   Welche Invarianten müssen immer gelten?
 -   Welche Annahmen gelten für Umgebung, Last und Nutzerverhalten?
--   Wo liegen die Grenzen des Ansatzes?
+-   Wo liegen die Grenzen des Ansatzes? Man kann auch fragen:  **Unter welchen Bedingungen löst die gewählte Idee das Problem nicht mehr zuverlässig oder nicht gut genug?**
 
 > **Faustregel:** Wer das Prinzip nicht in zwei oder drei Sätzen
 > erklären kann, hat es noch nicht verstanden. Dann ist es zu früh für
