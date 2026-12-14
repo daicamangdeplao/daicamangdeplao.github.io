@@ -1,4 +1,4 @@
-# Notification
+# Notification Feature in E-Commerce System
 
 Ein sinvoller Ansatz ist, Notification Feature als Subsystem zu implementieren. Dies ermöglicht eine Wiederverwendung des Features in anderen Teilen des Ssytem.
 
