@@ -6,15 +6,15 @@
 
 Warum sollte man das kennen?
 
-Im Betrieb und in der Fehleranalyse werden die Begriffe **Incident** und **Error** oft vermischt. Eine klare Trennung hilft bei der richtigen Priorisierung, Kommunikation und Ursachenanalyse: Reden wir über die Auswirkung auf den Service oder über die technische Ursache?
+Im Betrieb und in der Fehleranalyse werden die Begriffe **Incident** und **Error** oft vermischt. Eine klare Trennung hilft bei der richtigen Priorisierung, Kommunikation und Ursachenanalyse: Reden wir über **die Auswirkung auf den Service** oder über **die technische Ursache**?
 
 ## 2. Erklärung
 
-**Incident** (Störung/Vorfall)  
-Ein Ereignis, das den normalen Betrieb eines Systems oder Services unterbricht oder dessen Qualität mindert. Es beschreibt die **Auswirkung aus Sicht des Nutzers/Betriebs** (z. B. „Checkout nicht erreichbar"). Ein Incident wird gemeldet, priorisiert (Severity), bearbeitet und hat einen Lebenszyklus (offen → behoben).
-
 **Error** (Fehler)  
 Die **technische Ursache**: ein Defekt im Code, eine falsche Konfiguration oder eine fehlgeschlagene Operation (z. B. `NullPointerException`, HTTP 500). Ein Error ist konkret und lokal messbar.
+
+**Incident** (Störung/Vorfall)  
+Ein Ereignis, das den normalen Betrieb eines Systems oder Services unterbricht oder dessen Qualität mindert. Es beschreibt die **Auswirkung aus Sicht des Nutzers** (z. B. „Checkout nicht erreichbar"). Ein Incident wird gemeldet, priorisiert (Severity), bearbeitet und hat einen Lebenszyklus (offen → behoben).
 
 ## 3. Kernunterschied
 
